@@ -1,3 +1,9 @@
+## v0.2.6 (2026-12-20)
+
+### Other
+
+- bump dependencies ([0bb0708](https://github.com/ryangarber/markitdown-core/commit/0bb070860de60d156592d082d5ade6126476615a))
+
 ## v0.2.5 (2026-11-21)
 
 ### Other
